@@ -87,21 +87,6 @@ This project implements a machine learning-based Network Intrusion Detection Sys
 
 ---
 
-## How to Run
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/nids-project.git
-
-# Navigate to project
-cd nids-project
-
-
-# Run notebook / training script
-jupyter notebook
-```
-
----
 
 ## Author
 
